@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its readable syntax. It is used in web development, automation, data science, artificial intelligence, and scripting."
+  },
+  {
+    "question": "What is a variable in programming?",
+    "answer": "A variable is a named storage location used by a program to hold a value. The value can be read and, in many languages, changed while the program runs."
+  },
+  {
+    "question": "What is the difference between a compiler and an interpreter?",
+    "answer": "A compiler translates source code into another form, often machine code, before execution. An interpreter executes code through an interpreter at runtime. Some language implementations combine both approaches."
+  },
+  {
+    "question": "What is an algorithm?",
+    "answer": "An algorithm is a finite sequence of clear steps for solving a problem or completing a task."
+  },
+  {
+    "question": "What is a data structure?",
+    "answer": "A data structure is a way to organize and store data so it can be accessed and modified efficiently. Examples include arrays, linked lists, stacks, queues, trees, and graphs."
+  },
+  {
+    "question": "What is the difference between an array and a linked list?",
+    "answer": "An array stores elements in contiguous memory and supports fast index-based access. A linked list stores elements in nodes connected by links; inserting or deleting a node can be efficient when its position is known, but accessing an arbitrary position requires traversal."
+  },
+  {
+    "question": "What is object oriented programming?",
+    "answer": "Object-oriented programming (OOP) organizes software around objects that combine data and behavior. Common concepts include encapsulation, inheritance, polymorphism, and abstraction."
+  },
+  {
+    "question": "What is a database?",
+    "answer": "A database is an organized collection of data that can be stored, searched, updated, and managed using a database management system."
+  },
+  {
+    "question": "What is SQL?",
+    "answer": "SQL (Structured Query Language) is used to define, query, and manipulate data in relational database systems."
+  },
+  {
+    "question": "What is a primary key?",
+    "answer": "A primary key is a column or combination of columns that uniquely identifies each row in a database table. It must contain unique, non-null values."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "An API (Application Programming Interface) defines how software components communicate. A web API commonly allows applications to exchange data over HTTP."
+  },
+  {
+    "question": "What is HTML?",
+    "answer": "HTML (HyperText Markup Language) defines the structure and meaning of content on a web page, such as headings, paragraphs, links, images, and forms."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS (Cascading Style Sheets) controls the presentation of web pages, including colors, spacing, typography, layouts, and responsive design."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a programming language widely used to add interaction and dynamic behavior to websites. It can also run on servers using environments such as Node.js."
+  },
+  {
+    "question": "What is Git?",
+    "answer": "Git is a distributed version control system that tracks changes in files and helps developers collaborate on projects."
+  },
+  {
+    "question": "What is GitHub?",
+    "answer": "GitHub is a platform for hosting Git repositories and collaborating through features such as pull requests, issues, and code reviews."
+  },
+  {
+    "question": "What is recursion?",
+    "answer": "Recursion is a programming technique in which a function calls itself to solve smaller instances of a problem. A base case is needed to stop the recursive calls."
+  },
+  {
+    "question": "What is time complexity?",
+    "answer": "Time complexity describes how an algorithm's running time grows as the input size increases. Big-O notation is commonly used to express this growth."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a field of artificial intelligence in which systems learn patterns from data to make predictions or decisions without being explicitly programmed for every case."
+  },
+  {
+    "question": "How can I run a Python program?",
+    "answer": "Install Python, save your code in a file such as main.py, open a terminal in that folder, and run: python main.py. On some systems, use python3 main.py."
+  }
+]

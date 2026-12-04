@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="app">
+        <header class="header">
+            <div class="bot-icon">✦</div>
+            <div>
+                <h1>FAQ Assistant</h1>
+                <p>Computer Science & Programming Help</p>
+            </div>
+            <span class="online"><i></i> Online</span>
+        </header>
+
+        <section class="chat" id="chat" aria-live="polite">
+            <div class="message bot">
+                <div class="avatar">AI</div>
+                <div class="bubble">
+                    Hi! I'm your FAQ assistant. Ask me about Python, programming,
+                    data structures, databases, Git, or web development.
+                </div>
+            </div>
+        </section>
+
+        <div class="suggestions" id="suggestions">
+            <span>Try asking:</span>
+            <button type="button">What is Python?</button>
+            <button type="button">What is an API?</button>
+            <button type="button">What is recursion?</button>
+        </div>
+
+        <form class="input-area" id="chatForm">
+            <input id="questionInput" type="text" maxlength="500"
+                   placeholder="Type your question..." autocomplete="off" required>
+            <button id="sendButton" type="submit" aria-label="Send message">➤</button>
+        </form>
+        <p class="note">Answers are matched against a prepared FAQ dataset using TF-IDF and cosine similarity.</p>
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
